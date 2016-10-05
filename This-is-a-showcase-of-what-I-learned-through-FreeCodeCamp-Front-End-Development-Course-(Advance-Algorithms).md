@@ -82,9 +82,9 @@ Test String
 checkCashRegister(19.50, 20.00, [["PENNY", 1.01], ["NICKEL", 2.05], ["DIME", 3.10], ["QUARTER", 4.25], ["ONE", 90.00], ["FIVE", 55.00], ["TEN", 20.00], ["TWENTY", 60.00], ["ONE HUNDRED", 100.00]])
 
 
-### Validate US Telephone Numbers 
+### Inventory Update 
 
-The user may fill out the form field any way they choose as long as it is a valid US number.
+Compare and update the inventory stored in a 2D array against a second 2D array of a fresh delivery. Update the current existing inventory item quantities (in arr1). If an item cannot be found, add the new item and quantity into the inventory array. The returned inventory array should be in alphabetical order by item.
 
 function updateInventory(arr1, arr2) {
     // All inventory must be accounted for or you're fired!
@@ -112,5 +112,5 @@ function updateInventory(arr1, arr2) {
   
   arr1 = arr1.sort(sorter);
   return arr1;
-}
+    }
 
