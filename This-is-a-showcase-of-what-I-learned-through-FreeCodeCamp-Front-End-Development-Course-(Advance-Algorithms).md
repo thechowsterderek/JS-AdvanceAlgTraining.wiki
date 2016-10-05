@@ -1,17 +1,17 @@
 This is only a small sample of the complete advance algorithm section and what code I used to solve them.
 
-var bank = {
-    "PENNY": 0.01,
-    "NICKEL": 0.05,
-    "DIME": 0.10,
-    "QUARTER": 0.25,
-    "ONE": 1.00,
-    "FIVE": 5.00,
-    "TEN": 10.00,
-    "TWENTY": 20.00,
-    "FIFTY": 50.00,
-    "HUNDRED": 100.00
-};
+    var bank = {
+        "PENNY": 0.01,
+        "NICKEL": 0.05,
+        "DIME": 0.10,
+        "QUARTER": 0.25,
+        "ONE": 1.00,
+        "FIVE": 5.00,
+        "TEN": 10.00,
+        "TWENTY": 20.00,
+        "FIFTY": 50.00,
+        "HUNDRED": 100.00
+    };
 
 function checkCashRegister(price, cash, cid) {
     var change = cash - price;
