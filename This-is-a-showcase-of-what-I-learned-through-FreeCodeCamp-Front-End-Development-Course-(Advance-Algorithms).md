@@ -86,22 +86,22 @@ checkCashRegister(19.50, 20.00, [["PENNY", 1.01], ["NICKEL", 2.05], ["DIME", 3.1
 
 The user may fill out the form field any way they choose as long as it is a valid US number.
 
-    function telephoneCheck(str) {
-  if (isNaN(str[0]) && !isNaN(str[4]) || str.match(/\d[^-|\d|\s]/g) !== null && str.match(/\(\d+\)/g) === null) {
-    return false;
-  } else if (str.match(/\(/g) !== null && str.match(/\)/g) === null) {
-    return false;
-  }
-  str = str.replace(/\-|\(|\)|\s/g, '');
-  if (!isNaN(str)) {
-    if (str.length < 10 || str.length === 11 && str[0] != 1) {
-      return false;
-    } else if (str.length > 11) {
-      return false;
-    }
-    return true;
-  }
-  return false;
-    }
+`function telephoneCheck(str) {`
+  `if (isNaN(str[0]) && !isNaN(str[4]) || str.match(/\d[^-|\d|\s]/g) !== null && str.match(/\(\d+\)/g) === null) {`
+    `return false;`
+  `} else if (str.match(/\(/g) !== null && str.match(/\)/g) === null) {`
+    `return false;`
+  `}`
+  `str = str.replace(/\-|\(|\)|\s/g, '');`
+  `if (!isNaN(str)) {`
+    `if (str.length < 10 || str.length === 11 && str[0] != 1) {`
+      `return false;`
+    `} else if (str.length > 11) {`
+      `return false;`
+    `}`
+    `return true;`
+  `}`
+  `return false;`
+    `}`
 
 
