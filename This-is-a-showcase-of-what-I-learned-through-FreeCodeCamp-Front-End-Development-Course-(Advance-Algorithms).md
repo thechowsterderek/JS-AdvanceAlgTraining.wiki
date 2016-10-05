@@ -1,5 +1,10 @@
 This is only a small sample of the complete advance algorithm section and what code I used to solve them.
 
+### Exact Change 
+
+Design a cash register drawer function checkCashRegister() that accepts purchase price as the first argument (price), payment as the second argument (cash), and cash-in-drawer (cid) as the third argument.
+
+
     var bank = {
         "PENNY": 0.01,
         "NICKEL": 0.05,
@@ -63,3 +68,40 @@ This is only a small sample of the complete advance algorithm section and what c
         return changeArr;
     }
 }
+
+**Review by Me**
+
+Difficulty: 4/5 ****
+
+Thoughts by me
+
+At first I mapped each change to its own constant. Then I checked the cash register to see if the amount given can be  satisfied.  I create a new map for the cash I have in the register given in the initial state.  I compare the maps' totals to see if I can give back the change required by the state.
+
+Test String
+
+checkCashRegister(19.50, 20.00, [["PENNY", 1.01], ["NICKEL", 2.05], ["DIME", 3.10], ["QUARTER", 4.25], ["ONE", 90.00], ["FIVE", 55.00], ["TEN", 20.00], ["TWENTY", 60.00], ["ONE HUNDRED", 100.00]])
+
+
+### Validate US Telephone Numbers 
+
+The user may fill out the form field any way they choose as long as it is a valid US number.
+
+    function telephoneCheck(str) {
+  if (isNaN(str[0]) && !isNaN(str[4]) || str.match(/\d[^-|\d|\s]/g) !== null && str.match(/\(\d+\)/g) === null) {
+    return false;
+  } else if (str.match(/\(/g) !== null && str.match(/\)/g) === null) {
+    return false;
+  }
+  str = str.replace(/\-|\(|\)|\s/g, '');
+  if (!isNaN(str)) {
+    if (str.length < 10 || str.length === 11 && str[0] != 1) {
+      return false;
+    } else if (str.length > 11) {
+      return false;
+    }
+    return true;
+  }
+  return false;
+    }
+
+
