@@ -114,3 +114,16 @@ Compare and update the inventory stored in a 2D array against a second 2D array 
       return arr1;
     }
 
+
+**Review by Me**
+
+Difficulty: 3/5 ***
+
+Thoughts by me
+
+First i checked if the inventory is empty, and if it is, just make the new inventory into the inventory and sort it.  If the first array is not empty, I used a double loop to check each item and the number of it in the item to update the first array.  At the very end i sort the inventory before returning it
+
+Test String
+updateInventory([[21, "Bowling Ball"], [2, "Dirty Sock"], [1, "Hair Pin"], [5, "Microphone"]], [[2, "Hair Pin"], [3, "Half-Eaten Apple"], [67, "Bowling Ball"], [7, "Toothpaste"]])
+
+
