@@ -86,7 +86,7 @@ checkCashRegister(19.50, 20.00, [["PENNY", 1.01], ["NICKEL", 2.05], ["DIME", 3.1
 
 Compare and update the inventory stored in a 2D array against a second 2D array of a fresh delivery. Update the current existing inventory item quantities (in arr1). If an item cannot be found, add the new item and quantity into the inventory array. The returned inventory array should be in alphabetical order by item.
 
-function updateInventory(arr1, arr2) {
+    function updateInventory(arr1, arr2) {
     // All inventory must be accounted for or you're fired!
   function sorter(a,b){
     return a[1] > b[1];
