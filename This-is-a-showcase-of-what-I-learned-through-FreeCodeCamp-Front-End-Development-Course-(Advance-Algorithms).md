@@ -13,7 +13,7 @@ This is only a small sample of the complete advance algorithm section and what c
         "HUNDRED": 100.00
     };
 
-function checkCashRegister(price, cash, cid) {
+    function checkCashRegister(price, cash, cid) {
     var change = cash - price;
     var cidMap = new Map(cid.reverse());
     
