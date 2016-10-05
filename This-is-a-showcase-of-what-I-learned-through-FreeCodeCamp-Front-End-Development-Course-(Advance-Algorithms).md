@@ -86,22 +86,31 @@ checkCashRegister(19.50, 20.00, [["PENNY", 1.01], ["NICKEL", 2.05], ["DIME", 3.1
 
 The user may fill out the form field any way they choose as long as it is a valid US number.
 
-`function telephoneCheck(str) {`
-  `if (isNaN(str[0]) && !isNaN(str[4]) || str.match(/\d[^-|\d|\s]/g) !== null && str.match(/\(\d+\)/g) === null) {`
-    `return false;`
-  `} else if (str.match(/\(/g) !== null && str.match(/\)/g) === null) {`
-    `return false;`
-  `}`
-  `str = str.replace(/\-|\(|\)|\s/g, '');`
-  `if (!isNaN(str)) {`
-    `if (str.length < 10 || str.length === 11 && str[0] != 1) {`
-      `return false;`
-    `} else if (str.length > 11) {`
-      `return false;`
-    `}`
-    `return true;`
-  `}`
-  `return false;`
-    `}`
-
+function updateInventory(arr1, arr2) {
+    // All inventory must be accounted for or you're fired!
+  function sorter(a,b){
+    return a[1] > b[1];
+  }
+  if(arr1.length === 0){
+    arr1 = arr2;
+    arr1.sort(sorter);
+    return arr1;
+  }
+  
+    for(var i = 0; i< arr2.length;i++){
+      for(var k = 0; k<arr1.length; k++){
+        if(arr2[i][1] == arr1[k][1]){
+          arr1[k][0] += arr2[i][0];
+          break;
+        }
+        else if(k == arr1.length -1){
+          arr1.push([arr2[i][0],arr2[i][1]]);
+          break;
+        }
+      }
+    }
+  
+  arr1 = arr1.sort(sorter);
+  return arr1;
+}
 
