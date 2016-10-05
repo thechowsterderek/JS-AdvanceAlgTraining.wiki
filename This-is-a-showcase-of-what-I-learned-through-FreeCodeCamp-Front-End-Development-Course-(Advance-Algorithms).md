@@ -91,7 +91,7 @@ Compare and update the inventory stored in a 2D array against a second 2D array 
       function sorter(a,b){
     return a[1] > b[1];
   }
-  if(arr1.length === 0){
+      if(arr1.length === 0){
     arr1 = arr2;
     arr1.sort(sorter);
     return arr1;
