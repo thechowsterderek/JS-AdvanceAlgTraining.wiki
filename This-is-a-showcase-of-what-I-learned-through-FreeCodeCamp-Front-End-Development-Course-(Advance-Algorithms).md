@@ -88,7 +88,7 @@ Compare and update the inventory stored in a 2D array against a second 2D array 
 
     function updateInventory(arr1, arr2) {
     // All inventory must be accounted for or you're fired!
-  function sorter(a,b){
+      function sorter(a,b){
     return a[1] > b[1];
   }
   if(arr1.length === 0){
